@@ -1,118 +1,85 @@
-# 🌾 AgriTrade – Agricultural E-Commerce Platform
+# 🌾 AgriTrade
 
-A full-stack solution empowering **farmers, merchants, and admins** to trade agricultural products seamlessly.  
-Built with **Java Spring Boot + React + MySQL** ensuring secure and scalable operations.
+### A Full-Stack Agricultural E-Commerce Platform
 
----
+AgriTrade is a scalable, role-based web application that enables **farmers, merchants, and administrators** to trade agricultural products securely and efficiently.  
+It is designed to digitize agricultural commerce, improve transparency, and streamline order and inventory management across the supply chain.
 
-## 🚀 Features
-
-- 👨‍🌾 **Role-based System** – Farmer, Merchant & Admin access
-- 🔐 Secure Authentication (JWT)
-- 📦 Product Listing & Inventory Management
-- 💰 Order & Transaction Management
-- 📊 Dashboard with Analytics
-- 📝 Profile & Product Review System
-- 🌍 Fully Responsive & User-friendly UI
-- ⚡ Fast API communication with optimized DB queries
+Built using **Java Spring Boot, React, and MySQL**, the platform focuses on performance, security, and user experience.
 
 ---
 
-## 🛠️ Tech Stack
+## ✨ Core Capabilities
 
-| Layer | Technologies |
-|------|--------------|
-| **Frontend** | React 19, Bootstrap 5, React Router DOM, Framer Motion, React Icons |
-| **Backend** | Java 21, Spring Boot, Spring Security, REST APIs |
-| **Database** | MySQL |
-| **Tools** | Git, Postman, VS Code, IntelliJ IDEA |
-| **Deployment** | Vercel / Render (Coming Soon) |
+- 👨‍🌾 **Multi-Role Architecture** – Farmer, Merchant, and Admin access
+- 🔐 **Secure Authentication** – JWT-based login & authorization
+- 📦 **Product & Inventory Management**
+- 🛒 **Order & Transaction Processing**
+- ⭐ **Ratings, Reviews & User Profiles**
+- 📊 **Admin Dashboard with Analytics**
+- 📱 **Responsive & Modern UI**
+- ⚡ **High-performance REST APIs**
 
 ---
 
-## 📂 Project Structure
+## 🛠 Technology Stack
 
-AgriTrade/
-└── src/
-├── main/java/ # Backend - Spring Boot
-│ ├── controllers/
-│ ├── services/
-│ ├── repositories/
-│ └── models/
-└── frontend/src/ # Frontend - React
-├── components/
-├── pages/
-├── api/
-├── helpers/
-└── assets/
+| Layer          | Technologies                                  |
+| -------------- | --------------------------------------------- |
+| **Frontend**   | React, Bootstrap, React Router, Framer Motion |
+| **Backend**    | Java 21, Spring Boot, Spring Security         |
+| **Database**   | MySQL                                         |
+| **Tools**      | Git, Postman, VS Code, IntelliJ IDEA          |
+| **Deployment** | Vercel / Render (Planned)                     |
 
-yaml
+---
+
+## 📁 Project Structure
+
+AgriTrade/ ├── backend/ │ ├── controllers │ ├── services │ ├── repositories │ └── models └── frontend/ ├── components ├── pages ├── api ├── helpers └── assets
 Copy code
 
 ---
 
-## ⚙️ Installation
+## ⚙️ Local Setup
 
-### 1️⃣ Clone the repository
+### 1️⃣ Clone Repository
+
 ```bash
-git clone https://github.com/Abhishek0736/AgriTrade.git
+git clone https://github.com/KmSneha9696/AgriTrade.git
 cd AgriTrade
-2️⃣ Setup Backend (Spring Boot)
-bash
+2️⃣ Backend Setup
 Copy code
+Bash
 cd backend
 mvn install
-Configure DB in application.properties before running:
-
-env
-Copy code
-spring.datasource.url=jdbc:mysql://localhost:3306/agritrade
-spring.datasource.username=YOUR_DB_USER
-spring.datasource.password=YOUR_DB_PASSWORD
-Now run the Spring Boot server:
-
-bash
-Copy code
 mvn spring-boot:run
-3️⃣ Setup Frontend (React)
-bash
+Configure database in application.properties:
 Copy code
+
+spring.datasource.url=jdbc:mysql://localhost:3306/agritrade
+spring.datasource.username=YOUR_DB_USERNAME
+spring.datasource.password=YOUR_DB_PASSWORD
+3️⃣ Frontend Setup
+Copy code
+Bash
 cd frontend
 npm install
 npm start
-🔐 Security Notes
-JWT-based secure authentication
-
-Environment variables stored safely
-
-No sensitive info committed to repository
-
-📌 Future Enhancements
-AI-based Crop Price Forecasting
-
-Chat & Query Support between Farmers & Merchants
-
-Payment Gateway Integration
-
-Mobile App Version
-
-🧑‍💻 Author
-Abhishek Kumar
-Full-Stack Developer (Java + React)
-
-📌 GitHub: https://github.com/Abhishek0736
-🔗 LinkedIn: https://www.linkedin.com/in/abhishek-ku0736
-
-🤝 Contributing
-Fork the repository
-
-Create a new feature branch
-
-Commit your changes
-
-Push to branch
-
-Open a Pull Request 🚀
-
-📝 License
-This project is created for learning & educational purposes.  
+🔐 Security Design
+JWT-based authentication
+Role-based access control
+Secure RESTful API architecture
+Protected routes and endpoints
+🚀 Planned Enhancements
+AI-powered crop price forecasting
+In-app chat between farmers and merchants
+Payment gateway integration
+Mobile application
+👩‍💻 Maintained By
+Sneha Kumari
+GitHub: https://github.com/KmSneha9696
+This repository contains Sneha’s independently maintained version of the AgriTrade platform for development, learning, and portfolio use.
+📜 License
+This project is open-source and created for educational and non-commercial purposes.
+```
